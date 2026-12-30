@@ -1,10 +1,12 @@
 """Presigned MinIO URLs must be signed for the host the browser can reach."""
 
+from typing import Any
+
 from anpr_common.config import Settings
 from api import deps
 
 
-def _presigned_url(**env: str) -> str:
+def _presigned_url(**env: Any) -> str:
     deps._minio_presign_client = None  # the client is cached per process
     settings = Settings(MINIO_ACCESS_KEY="k", MINIO_SECRET_KEY="s", **env)
     client = deps.get_minio_presign(settings)

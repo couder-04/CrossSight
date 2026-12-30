@@ -120,7 +120,7 @@ class _RunPublisher(_Publisher):
 def _tiny_video(path, frames: int = 12, fps: float = 10.0) -> str:
     import cv2
 
-    writer = cv2.VideoWriter(str(path), cv2.VideoWriter_fourcc(*"MJPG"), fps, (320, 240))
+    writer = cv2.VideoWriter(str(path), cv2.VideoWriter.fourcc(*"MJPG"), fps, (320, 240))
     for i in range(frames):
         writer.write(np.full((240, 320, 3), 20 * (i % 10), np.uint8))
     writer.release()
