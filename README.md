@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/banner.svg" width="100%" alt="CrossSight: Number plates from many cameras, on one city map" /></p>
+
 # CrossSight
 
 **City-wide number plate recognition for Indian traffic.** [Live demo](https://crosssight.vercel.app/)
