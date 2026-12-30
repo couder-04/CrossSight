@@ -1,4 +1,6 @@
-# City-wide ANPR Intelligence Platform
+# CrossSight
+
+**City-wide number plate recognition for Indian traffic.** [Live demo](https://crosssight.vercel.app/)
 
 Centralized MVP that ingests license-plate reads from a city-wide camera network (simulated or OCR) and provides trajectory reconstruction, traffic analytics, real-time alerts, and a GIS control-room dashboard.
 
